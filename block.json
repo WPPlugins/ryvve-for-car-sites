@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ryvve/calculator",
+	"title": "Ryvve Car Calculator",
+	"category": "widgets",
+	"icon": "car",
+	"description": "Tire size, wheel offset, gear ratio, quarter mile or compression ratio calculator.",
+	"keywords": [ "tire", "wheel", "offset", "gear", "calculator", "car" ],
+	"textdomain": "ryvve-for-car-sites",
+	"attributes": {
+		"type": { "type": "string", "default": "tire-size" },
+		"theme": { "type": "string", "default": "" },
+		"units": { "type": "string", "default": "" },
+		"accent": { "type": "string", "default": "" },
+		"showTitle": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"spacing": { "margin": true }
+	},
+	"editorScript": "ryvve-fcs-block"
+}
